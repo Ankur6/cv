@@ -1,2 +1,2 @@
 #CV
-#TRUST CHAIN AI
+#Trust chain AI (2026)
